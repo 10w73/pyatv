@@ -35,13 +35,13 @@ _MAC_REGEX = r"[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
 
 
 DEFAULT_NAME = "pyatv"
-DEFUALT_MAC = "02:70:79:61:74:76"  # Locally administrated (02) + "pyatv" in hex
-DEFAULT_DEVICE_ID = "FF:70:79:61:74:76"  # 0xFF + "pyatv"
+DEFUALT_MAC = "FF:FF:FF:FF:FF:FF"
+DEFAULT_DEVICE_ID = "FF:FF:FF:FF:FF:FF"
 DEFAULT_RP_ID = "cafecafecafe"
-DEFAULT_MODEL = "iPhone10,6"
+DEFAULT_MODEL = "iPhone14,3"
 DEFAULT_OS_NAME = "iPhone OS"
-DEFAULT_OS_BUILD = "18G82"
-DEFAULT_OS_VERSION = "14.7.1"
+DEFAULT_OS_BUILD = "19A346"
+DEFAULT_OS_VERSION = "15.0"
 
 # pylint: disable=invalid-name
 

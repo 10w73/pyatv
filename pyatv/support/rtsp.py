@@ -19,7 +19,7 @@ from pyatv.support.metadata import MediaMetadata
 _LOGGER = logging.getLogger(__name__)
 
 FRAMES_PER_PACKET = 352
-USER_AGENT = "AirPlay/550.10"
+USER_AGENT = "AirPlay/320.20"
 HTTP_PROTOCOL = "HTTP/1.1"
 
 ANNOUNCE_PAYLOAD = (
@@ -91,7 +91,7 @@ class RtspSession:
     @property
     def uri(self) -> str:
         """Return URI used for session requests."""
-        return f"rtsp://{self.connection.local_ip}/{self.session_id}"
+        return f"rtsp://localhost/{self.session_id}"
 
     @staticmethod
     def error_received(exc) -> None:

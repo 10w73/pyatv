@@ -119,8 +119,9 @@ class AP2Session:
         resp = await self._setup(
             {
                 "isRemoteControlOnly": True,
+                "qualifier": ["txtAirPlay"],
                 "osName": self._info.os_name,
-                "sourceVersion": "550.10",
+                "sourceVersion": "320.20",
                 "timingProtocol": "None",
                 "model": self._info.model,
                 "deviceID": self._info.device_id,
