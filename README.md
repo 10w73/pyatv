@@ -20,6 +20,13 @@ app/iTunes in macOS.
 
 All the documentation you need is available at **[pyatv.dev](https://pyatv.dev)**.
 
+# Compatibility notes
+
+If pairing or remote control fails on newer tvOS versions, make sure AirPlay access
+allows your device and complete pairing for both AirPlay and Companion when needed.
+The development branch includes updated AirPlay control channel defaults that align
+with current Apple TV behavior.
+
 # What can it do?
 
 Some examples include:

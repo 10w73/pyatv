@@ -1,5 +1,19 @@
 # CHANGES
 
+## Unreleased
+
+This is a development snapshot of the fork.
+
+**Changes:**
+
+*Protocol: AirPlay:*
+
+```
+airplay: Align AirPlay control channel headers and session identifiers
+airplay: Use iOS 15-era client defaults for AP2 control
+airplay: Use rtsp://localhost/<session_id> for control channel SETUP
+```
+
 ## 0.16.1 Uter (2025-07-12)
 
 Hey-ho, minor release (finally) that should fix:
@@ -3705,4 +3719,3 @@ in the changes.
 ## 0.0.1 (2017-02-01)
 
 * Initial version
-
