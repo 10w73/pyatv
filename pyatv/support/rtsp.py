@@ -9,6 +9,7 @@ from hashlib import md5
 import logging
 import plistlib
 from random import randrange
+from uuid import uuid4
 from typing import Any, Dict, Mapping, NamedTuple, Optional, Tuple, Union
 
 from pyatv.protocols.dmap import tags
@@ -84,9 +85,9 @@ class RtspSession:
 
         self.digest_info: Optional[DigestInfo] = None  # Password authentication
         self.cseq = 0
-        self.session_id: int = randrange(2**32)
-        self.dacp_id: str = f"{randrange(2 ** 64):X}"
-        self.active_remote: int = randrange(2**32)
+        self.session_id: str = str(uuid4()).upper()
+        self.dacp_id: str = self.session_id
+        self.active_remote: int = 0
 
     @property
     def uri(self) -> str:
@@ -270,6 +271,7 @@ class RtspSession:
             "DACP-ID": self.dacp_id,
             "Active-Remote": self.active_remote,
             "Client-Instance": self.dacp_id,
+            "X-Apple-Session-ID": self.session_id,
         }
 
         # Add the password authentication if required
